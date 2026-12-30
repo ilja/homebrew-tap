@@ -1,6 +1,6 @@
 cask "gifme" do
-  version "0.3.0"
-  sha256 "223d590a64511f2e64f2e34d83162dc3e71add80c45a83fafece3eb26a90ff88"
+  version "0.3.1"
+  sha256 "30590c0b2ba62ddda16b9da723fd6b299f5d1bfc2c283f475354d0428e162121"
 
   url "https://github.com/ilja/gifme/releases/download/v#{version}/Gifme-#{version}.zip"
   name "Gifme"
