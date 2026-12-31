@@ -1,6 +1,6 @@
 cask "tabslinger" do
-  version "0.1.0"
-  sha256 "faf38d35d9a56cc6f9ed044bb87452ee6ab0c0dfe8b6bb3c60948f2051482f9d"
+  version "0.1.1"
+  sha256 "1b03df74680dc8e9eb2564373533d56e4004acc848f48973cd995c6b7e71754a"
 
   url "https://github.com/ilja/tabslinger/releases/download/v#{version}/TabSlinger-mac-arm64.dmg"
   name "TabSlinger"
